@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36301.6
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ashes.Api", "Ashes.Api.csproj", "{C323505A-9EE2-4315-A768-4A91EAAFB68F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ashes.Domain", "..\Ashes.Domain\Ashes.Domain.csproj", "{C5E183B8-6293-41C8-8417-E4508E3D8034}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ashes.Data", "..\Ashes.Data\Ashes.Data.csproj", "{58EF48B4-813E-4927-A5AE-84D9BE484D45}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C323505A-9EE2-4315-A768-4A91EAAFB68F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C323505A-9EE2-4315-A768-4A91EAAFB68F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C323505A-9EE2-4315-A768-4A91EAAFB68F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C323505A-9EE2-4315-A768-4A91EAAFB68F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C5E183B8-6293-41C8-8417-E4508E3D8034}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5E183B8-6293-41C8-8417-E4508E3D8034}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5E183B8-6293-41C8-8417-E4508E3D8034}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5E183B8-6293-41C8-8417-E4508E3D8034}.Release|Any CPU.Build.0 = Release|Any CPU
+		{58EF48B4-813E-4927-A5AE-84D9BE484D45}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{58EF48B4-813E-4927-A5AE-84D9BE484D45}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{58EF48B4-813E-4927-A5AE-84D9BE484D45}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{58EF48B4-813E-4927-A5AE-84D9BE484D45}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {ABB4A730-0B30-4B7A-8F1D-A70009E49BB2}
+	EndGlobalSection
+EndGlobal
